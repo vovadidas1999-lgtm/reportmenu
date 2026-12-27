@@ -1,0 +1,12 @@
+name: ReportMenuPlugin
+version: 1.0
+main: com.example.reports.ReportPlugin
+api-version: '1.21'
+commands:
+  report:
+    description: Отправить репорт или открыть меню репортов
+    usage: /report <ник> <причина> | /report menu
+permissions:
+  reports.admin:
+    description: Открывать меню репортов
+    default: op
